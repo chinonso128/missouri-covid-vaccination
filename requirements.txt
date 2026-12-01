@@ -1,4 +1,10 @@
-tidyverse
+Metrics
 caret
-rpart
+corrplot
+dplyr
+maps
 randomForest
+stringr
+tidyverse
+tree
+viridis
