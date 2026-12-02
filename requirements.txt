@@ -8,3 +8,4 @@ stringr
 tidyverse
 tree
 viridis
+glmnet
