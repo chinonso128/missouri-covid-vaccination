@@ -1,0 +1,3 @@
+"model","predictors","RMSE","Rsquared","seconds"
+"rf","education",6.10192979919543,0.26759368484431,1.47617721557617
+"rf","education + controls",5.70629818865379,0.331054308197117,5.51205396652222

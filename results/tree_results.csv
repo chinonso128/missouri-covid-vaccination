@@ -1,0 +1,3 @@
+"model","predictors","RMSE","Rsquared","seconds"
+"tree","education",5.9327040072342,0.285286402142301,0.779988050460815
+"tree","education + controls",6.1956969580504,0.259628589260615,0.535997152328491

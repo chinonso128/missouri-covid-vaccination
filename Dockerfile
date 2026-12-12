@@ -3,5 +3,4 @@ WORKDIR /app
 COPY requirements.txt .
 RUN xargs install2.r --error --skipinstalled < requirements.txt
 COPY . .
-CMD ["bash"]
-
+CMD ["bash"]/

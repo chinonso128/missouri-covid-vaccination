@@ -1,0 +1,12 @@
+"variable","correlation"
+"pct_fully_vaccinated",1
+"pct_bachelors",0.59
+"pct_less_than_high_school",-0.57
+"median_income",0.5
+"pct_age65",-0.13
+"pct_rural",-0.39
+"pct_poverty",-0.34
+"pct_uninsured",-0.49
+"pct_disability",-0.53
+"obesity_rate",-0.02
+"smoking_prevalence",-0.54
