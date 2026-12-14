@@ -1,0 +1,47 @@
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   3.5.1     ✔ tibble    3.2.1
+✔ lubridate 1.9.3     ✔ tidyr     1.3.1
+✔ purrr     1.0.2     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Loading required package: lattice
+
+Attaching package: ‘caret’
+
+The following object is masked from ‘package:purrr’:
+
+    lift
+
+  model           predictors     RMSE  Rsquared   seconds
+1    lm            education 5.393207 0.3719264 0.2974648
+2    lm education + controls 5.298608 0.3935969 0.4066050
+
+Call:
+lm(formula = .outcome ~ ., data = dat)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-14.0641  -3.5545   0.5303   3.6526  12.2624 
+
+Coefficients:
+                            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)               13.6014945 11.6723836   1.165 0.246500    
+pct_bachelors              0.3916183  0.1516531   2.582 0.011165 *  
+pct_less_than_high_school -0.0710238  0.2097346  -0.339 0.735547    
+median_income              0.0002412  0.0002987   0.808 0.421082    
+pct_age65                  0.6290768  0.1780167   3.534 0.000606 ***
+pct_rural                 -0.0454180  0.0274810  -1.653 0.101323    
+pct_poverty               -0.0306296  0.2352905  -0.130 0.896670    
+pct_uninsured             -0.3330800  0.1529962  -2.177 0.031674 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 5.125 on 107 degrees of freedom
+Multiple R-squared:  0.4756,	Adjusted R-squared:  0.4413 
+F-statistic: 13.87 on 7 and 107 DF,  p-value: 1.122e-12
+
+Saved /data/results/lm_results.csv

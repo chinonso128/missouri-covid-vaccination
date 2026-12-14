@@ -1,0 +1,8 @@
+job-cm98m-clean      Complete   1/1           2m35s      52m
+job-cm98m-compare    Complete   1/1           41s        16m
+job-cm98m-eda        Complete   1/1           65s        25m
+job-cm98m-enet       Complete   1/1           108s       21m
+job-cm98m-features   Complete   1/1           65s        25m
+job-cm98m-lm         Complete   1/1           13s        21m
+job-cm98m-rf         Complete   1/1           58s        21m
+job-cm98m-tree       Complete   1/1           15s        21m

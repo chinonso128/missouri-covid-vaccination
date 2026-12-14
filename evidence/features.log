@@ -1,0 +1,56 @@
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   3.5.1     ✔ tibble    3.2.1
+✔ lubridate 1.9.3     ✔ tidyr     1.3.1
+✔ purrr     1.0.2     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Loading required package: lattice
+
+Attaching package: ‘caret’
+
+The following object is masked from ‘package:purrr’:
+
+    lift
+
+     pct_fully_vaccinated             pct_bachelors             median_income 
+                     1.00                      0.59                      0.50 
+             obesity_rate                 pct_age65               pct_poverty 
+                    -0.02                     -0.13                     -0.34 
+                pct_rural             pct_uninsured            pct_disability 
+                    -0.39                     -0.49                     -0.53 
+       smoking_prevalence pct_less_than_high_school 
+                    -0.54                     -0.57 
+
+Recursive feature selection
+
+Outer resampling method: Cross-Validated (10 fold) 
+
+Resampling performance over subset size:
+
+ Variables  RMSE Rsquared   MAE RMSESD RsquaredSD  MAESD Selected
+         1 6.559   0.1488 5.313 0.9574     0.1427 0.6033         
+         2 6.368   0.2223 5.315 1.0117     0.1767 0.7938         
+         3 5.692   0.3538 4.675 0.8707     0.1625 0.6891         
+         4 5.272   0.4463 4.322 0.8085     0.1818 0.7030         
+         5 5.306   0.4385 4.399 0.6877     0.1691 0.6349         
+         6 5.163   0.4751 4.277 0.5238     0.1763 0.5068         
+         7 5.234   0.4670 4.320 0.5988     0.1784 0.5777         
+         8 5.152   0.4902 4.224 0.6546     0.1569 0.6747        *
+         9 5.184   0.4783 4.263 0.6838     0.1659 0.6858         
+        10 5.284   0.4641 4.313 0.7624     0.1721 0.7340         
+
+The top 5 variables (out of 8):
+   pct_age65, smoking_prevalence, pct_uninsured, pct_disability, pct_bachelors
+
+Selected variables:
+[1] "pct_age65"                 "smoking_prevalence"       
+[3] "pct_uninsured"             "pct_disability"           
+[5] "pct_bachelors"             "pct_less_than_high_school"
+[7] "pct_poverty"               "obesity_rate"             
+null device 
+          1 
+Saved correlations.csv, rfe_results.csv and rfe_plot.png

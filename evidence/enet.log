@@ -1,0 +1,44 @@
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   3.5.1     ✔ tibble    3.2.1
+✔ lubridate 1.9.3     ✔ tidyr     1.3.1
+✔ purrr     1.0.2     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Loading required package: lattice
+
+Attaching package: ‘caret’
+
+The following object is masked from ‘package:purrr’:
+
+    lift
+
+  model           predictors     RMSE  Rsquared  seconds
+1  enet            education 5.390022 0.3731524 3.273861
+2  enet education + controls 5.222907 0.4071101 2.688620
+  alpha    lambda
+7   0.1 0.6536655
+glmnet variable importance
+
+                          Overall
+pct_bachelors              100.00
+pct_age65                   76.17
+pct_uninsured               51.89
+pct_rural                   44.88
+median_income               36.27
+pct_less_than_high_school   30.91
+pct_poverty                  0.00
+8 x 1 sparse Matrix of class "dgCMatrix"
+                                  s1
+(Intercept)               29.6173913
+pct_bachelors              2.2119031
+pct_less_than_high_school -0.7617711
+median_income              0.8742980
+pct_age65                  1.7116373
+pct_rural                 -1.0550590
+pct_poverty               -0.1129553
+pct_uninsured             -1.2021266
+Saved /data/results/enet_results.csv
