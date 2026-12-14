@@ -79,6 +79,10 @@ Wait for each stage to show `Complete` before starting the next one.
 | Elastic Net | 5.39 | 0.37 | **5.22** | **0.41** |
 
 Full results: `results/all_results.csv`. Chart: `plots/model_comparison.png`.
+Education alone explains about 37% of county differences in vaccination.
+Adding the controls raises this only a little, to about 41%, and bachelor's % stays significant.
+The best model was Elastic Net (RMSE 5.22, R² 0.41). Simple models beat the tree and random forest.
+Older counties vaccinated more, and counties with more uninsured people vaccinated less.
 
 Runtime on Nautilus (1 CPU, 2Gi per Job, Dec 14, 2026): clean 2m35s (including the image pull), eda and features 65s each in parallel, lm 13s, tree 15s, rf 58s, enet 108s, compare 41s. Logs are in `evidence/`.
 
